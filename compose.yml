@@ -52,7 +52,7 @@ services:
     depends_on:
       - web
       - redis
-    command: celery --app=config worker --loglevel=info --logfile=logs/celery.log
+    command: celery --app=config worker --loglevel=info
 
   centrifugo:
     container_name: centrifugo
